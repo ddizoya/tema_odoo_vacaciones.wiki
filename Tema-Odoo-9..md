@@ -1,4 +1,4 @@
-## [Tema Odoo 9](https://www.odoo.com/documentation/9.0/howtos/themes.html).
+###[Tema Odoo 9](https://www.odoo.com/documentation/9.0/howtos/themes.html).
 
 ###Pasos realizados.
 * Creación de la estructura básica:
