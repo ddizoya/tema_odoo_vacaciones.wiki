@@ -1,6 +1,5 @@
 ###[Tema Odoo 9](https://www.odoo.com/documentation/9.0/howtos/themes.html).
-
-###Pasos realizados.
+    Paros realizados por mí, siguiendo el tutorial. 
 * Creación de la estructura básica:
  * __ openerp __.py
  * __ init __.py
